@@ -106,5 +106,3 @@ app/
   domain/      # Modelos, schemas e serviços
 main.py        # Ponto de entrada da aplicação
 ```
-
-"""
