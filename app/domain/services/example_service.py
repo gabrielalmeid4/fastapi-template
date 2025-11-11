@@ -1,8 +1,9 @@
 from app.domain.models.example import Example
 from app.core.database import SessionDependency
-from app.domain.schemas.example import ExampleCreate 
+from app.domain.schemas.example import ExampleCreate
 from sqlmodel import select
 from fastapi.exceptions import HTTPException
+
 
 class ExampleService:
     def __init__(self, session: SessionDependency):
